@@ -1,0 +1,22 @@
+# Core ML / CV
+tensorflow==2.19.0
+numpy
+pillow
+
+# Data download
+kagglehub
+
+# EDA / evaluation / plotting
+matplotlib
+seaborn
+scikit-learn
+
+# Deployment
+streamlit
+
+# Config
+pyyaml
+
+# Notebook (to open/run notebooks/mobilenetv2_face_mask_capstone.ipynb)
+jupyter
+nbconvert

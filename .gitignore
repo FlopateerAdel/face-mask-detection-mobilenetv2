@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Trained models are large binaries -> keep out of git (regenerate via training
+# commands, or attach to a GitHub Release for submission).
+outputs/models/*.keras
+outputs/models/*.h5
+
+# NOTE: outputs/figures/*.png and outputs/reports/* ARE committed on purpose,
+# because the README embeds them so it renders correctly on GitHub.
+
+# Large local datasets (downloaded via kagglehub at runtime)
+datasets/data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Claude settings
+.claude/
+
+# Setup scaffolding & course materials — internal prompt/instruction files and
+# lecture handouts, not part of the portfolio deliverable. Kept locally, excluded
+# from the public repo. Delete manually if you don't want them on disk either.
+Claude_Code_Part1/
+Claude_Code_Part2/
+Claude_Code_Part3/
+Claude_Code_Part4/
+Claude_Code_Starter_Kit/
+CLAUDE.md
+IMPORTANT_FILES.md
+docs/

@@ -1,0 +1,10 @@
+Face Mask Dataset - EDA Summary
+========================================
+Data directory: C:\Users\flopa\.cache\kagglehub\datasets\omkargurav\face-mask-dataset\versions\1\data
+Total images: 7553
+  with_mask: 3725
+  without_mask: 3828
+
+Sampled images for size stats: 400
+Width  - min 38, max 5760, mean 289
+Height - min 60, max 4608, mean 291

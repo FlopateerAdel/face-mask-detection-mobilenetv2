@@ -1,0 +1,27 @@
+# Central configuration for the Face Mask Detection project.
+
+dataset:
+  kaggle_id: "omkargurav/face-mask-dataset"   # downloaded via kagglehub
+  class_names: ["with_mask", "without_mask"]
+
+image:
+  height: 224
+  width: 224
+  channels: 3
+
+training:
+  batch_size: 32
+  val_split: 0.2
+  seed: 42
+  head_epochs: 10          # frozen-backbone stage
+  finetune_epochs: 5       # fine-tuning stage
+  head_lr: 0.001
+  finetune_lr: 0.00001
+  finetune_from_layer: 100 # unfreeze MobileNetV2 layers from this index onward
+
+paths:
+  outputs: "outputs"
+  models: "outputs/models"
+  figures: "outputs/figures"
+  reports: "outputs/reports"
+  model_file: "outputs/models/mobilenetv2_face_mask.keras"
